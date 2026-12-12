@@ -1,0 +1,3 @@
+﻿Teste em Python
+
+Teste de abertura de arquivos
